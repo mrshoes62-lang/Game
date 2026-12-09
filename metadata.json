@@ -1,0 +1,6 @@
+{
+  "name": "Prism Breaker 打磚塊",
+  "description": "A crisp, tactile arcade brick-breaker game with multi-hit bricks, power-ups, combo physics, and 5 handcrafted stages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
